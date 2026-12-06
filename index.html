@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Attendance Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header with College Name -->
+  <header>
+    <h1>ABC College of Engineering</h1>
+    <p>Student Attendance Management System</p>
+  </header>
+
+  <main class="container">
+    <!-- Input Section to Add a Student -->
+    <section class="add-student">
+      <input type="text" id="studentNameInput" placeholder="Enter student name">
+      <button id="addStudentBtn" onclick="addStudent()">Add Student</button>
+    </section>
+
+    <!-- Summary Counts -->
+    <section class="summary">
+      <div class="count-box total">
+        Total Students: <span id="totalCount">0</span>
+      </div>
+      <div class="count-box present">
+        Present: <span id="presentCount">0</span>
+      </div>
+      <div class="count-box absent">
+        Absent: <span id="absentCount">0</span>
+      </div>
+    </section>
+
+    <!-- Student List -->
+    <section class="list-section">
+      <h2>Student List</h2>
+      <p id="emptyMessage">No students added yet.</p>
+      <ul id="studentList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 14px;
+  color: #dcdcdc;
+}
+
+/* Main Container */
+.container {
+  max-width: 700px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Add Student Input Section */
+.add-student {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-student input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.add-student button {
+  padding: 10px 18px;
+  font-size: 16px;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-student button:hover {
+  background-color: #216694;
+}
+
+/* Summary Section */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.count-box {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.count-box.total {
+  background-color: #eef2f5;
+  color: #2c3e50;
+}
+
+.count-box.present {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.count-box.absent {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Student List */
+.list-section h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+#emptyMessage {
+  color: #777;
+  font-style: italic;
+}
+
+#studentList {
+  list-style: none;
+}
+
+.student-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.student-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.student-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.status-badge {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  background-color: #eee;
+  color: #555;
+}
+
+.status-badge.present {
+  background-color: #28a745;
+  color: white;
+}
+
+.status-badge.absent {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Action Buttons */
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+}
+
+.btn-present {
+  background-color: #28a745;
+}
+
+.btn-present:hover {
+  background-color: #218838;
+}
+
+.btn-absent {
+  background-color: #dc3545;
+}
+
+.btn-absent:hover {
+  background-color: #c82333;
+}
+
+.btn-remove {
+  background-color: #6c757d;
+}
+
+.btn-remove:hover {
+  background-color: #5a6268;
+}
